@@ -410,7 +410,7 @@ function rotular(el, clave, valor) {
         if (escudo && idEquipo) {
             ponerImagen(escudo, `${BASE}Teams/normals/l${idEquipo}.png`, equipo?.teamname ?? "Equipo");
             const enlace = document.createElement("a");
-            enlace.href = `../FichaEquipos.html?id=${idEquipo}`;
+            enlace.href = `FichaEquipos.html?id=${idEquipo}`;
             escudo.replaceWith(enlace);
             enlace.append(escudo);
         } else if (escudo) escudo.style.display = "none";
