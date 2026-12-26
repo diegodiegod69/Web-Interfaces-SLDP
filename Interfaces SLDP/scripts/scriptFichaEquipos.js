@@ -272,8 +272,32 @@ function rotular(el, clave, valor) {
     const carpeta = ruta => BASE + DATOS + encodeURIComponent(ruta) + "/";
     const $ = selector => document.querySelector(selector);
 
-    // Nombre del estadio según los locs; si falta, el de stadiums.txt
-    async function leerNombreEstadio(idEstadio) {
+    // Id de la comunidad si el texto es su nombre (en cualquier idioma); si no, undefined
+    function idComunidad(texto) {
+        const igualar = t => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+        const otros = { "pais vasco": "Euskadi", "comunidad de madrid": "Madrid", "catalunya": "Cataluña" };
+        const buscado = igualar(otros[igualar(texto)] ?? texto);
+        return Object.keys(COMUNIDADES_I18N).find(id =>
+            [id, ...Object.values(COMUNIDADES_I18N[id])].some(n => igualar(n) === buscado));
+    }
+
+    // La localización se traduce cuando es una comunidad; las ciudades se dejan igual
+    function mostrarLocalizacion(ciudad) {
+        rotular($(".Ciu"), "localizacion", ciudad ?? tr("sinDatos"));
+        const id = ciudad && idComunidad(ciudad);
+        if (!id) return;
+        const valor = document.createElement("span");
+        valor.dataset.i18n = id;
+        valor.textContent = tr(id);
+        $(".Ciu").lastChild.replaceWith(valor); // cambia el texto fijo por uno traducible
+    }
+
+    // Nombre del estadio: stadiumassignments.txt; si falta, los locs o stadiums.txt
+    async function leerNombreEstadio(idEquipo, idEstadio) {
+        // Primero, el nombre asignado al equipo en stadiumassignments.txt
+        const asignados = await leerTabla(NOMBRES, "stadiumassignments.txt", true);
+        const asignado = asignados.find(a => a.teamid === idEquipo)?.stadiumcustomname;
+        if (asignado) return asignado;
         if (!idEstadio) return null;
         const clave = `StadiumName_${idEstadio}`;
         for (const archivo of ["LanguageStrings1.txt", "LanguageStrings2.txt"]) {
@@ -304,7 +328,7 @@ function rotular(el, clave, valor) {
         ponerImagen($(".EsEq"), `${BASE}Teams/normals/l${id}.png`, `Escudo ${nombre}`);
         $(".NomEq").textContent = nombre;
         rotular($(".Fun"), "fundacion", Number(equipo.foundationyear) || tr("sinDatos"));
-        rotular($(".Ciu"), "localizacion", ciudad ?? tr("sinDatos"));
+        mostrarLocalizacion(ciudad);
         $(".ValGen").textContent = equipo.overallrating || "-";
 
         const titulos = [
@@ -329,7 +353,7 @@ function rotular(el, clave, valor) {
         const img = $(".Reg");
         if (!region) return void (img.parentElement.style.display = "none");
         const [nombre, logo = nombre] = DATOS_REGION[region];
-        ponerImagen(img, `${carpeta("logos comunidad")}${encodeURIComponent(logo)}.png`, nombre);
+        ponerImagen(img, `${carpeta("logos comunidad")}${encodeURIComponent(logo)}.png`, tr(region));
         enlazar(img, "comunidad", ["Ceuta", "Melilla"].includes(region) ? "CeutaMelilla" : region);
     }
 
@@ -422,7 +446,7 @@ function rotular(el, clave, valor) {
         mostrarRegion(region);
 
         const idEstadio = estadios.find(s => s.teamid === id)?.stadiumid;
-        leerNombreEstadio(idEstadio)
+        leerNombreEstadio(id, idEstadio)
             .catch(error => console.error(error))
             .then(estadio => { rotular($(".Est"), "estadio", estadio ?? tr("sinDatos")); });
 
