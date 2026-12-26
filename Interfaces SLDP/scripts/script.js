@@ -1022,12 +1022,238 @@ function tr(clave) {
     return idiomaGuardado().textos[clave] ?? clave;
 }
 
+//Nombres de las comunidades en cada idioma (la clave es el id de los filtros)
+const COMUNIDADES_I18N = {
+    "Galicia": {
+        "LAST": "Galicia",
+        "LCAS": "Galicia",
+        "LCAT": "Galícia",
+        "LING": "Galicia",
+        "LEUS": "Galizia",
+        "LGAL": "Galicia",
+        "LLEO": "Galicia",
+        "LVAL": "Galícia"
+    },
+    "Asturias": {
+        "LAST": "Asturies",
+        "LCAS": "Asturias",
+        "LCAT": "Astúries",
+        "LING": "Asturias",
+        "LEUS": "Asturias",
+        "LGAL": "Asturias",
+        "LLEO": "Asturies",
+        "LVAL": "Astúries"
+    },
+    "Cantabria": {
+        "LAST": "Cantabria",
+        "LCAS": "Cantabria",
+        "LCAT": "Cantàbria",
+        "LING": "Cantabria",
+        "LEUS": "Kantabria",
+        "LGAL": "Cantabria",
+        "LLEO": "Cantabria",
+        "LVAL": "Cantàbria"
+    },
+    "Euskadi": {
+        "LAST": "Euskadi",
+        "LCAS": "Euskadi",
+        "LCAT": "Euskadi",
+        "LING": "Basque Country",
+        "LEUS": "Euskadi",
+        "LGAL": "Euskadi",
+        "LLEO": "Euskadi",
+        "LVAL": "Euskadi"
+    },
+    "Navarra": {
+        "LAST": "Navarra",
+        "LCAS": "Navarra",
+        "LCAT": "Navarra",
+        "LING": "Navarre",
+        "LEUS": "Nafarroa",
+        "LGAL": "Navarra",
+        "LLEO": "Navarra",
+        "LVAL": "Navarra"
+    },
+    "Aragon": {
+        "LAST": "Aragón",
+        "LCAS": "Aragón",
+        "LCAT": "Aragó",
+        "LING": "Aragon",
+        "LEUS": "Aragoi",
+        "LGAL": "Aragón",
+        "LLEO": "Aragón",
+        "LVAL": "Aragó"
+    },
+    "Cataluña": {
+        "LAST": "Cataluña",
+        "LCAS": "Cataluña",
+        "LCAT": "Catalunya",
+        "LING": "Catalonia",
+        "LEUS": "Katalunia",
+        "LGAL": "Cataluña",
+        "LLEO": "Cataluña",
+        "LVAL": "Catalunya"
+    },
+    "Rioja": {
+        "LAST": "La Rioja",
+        "LCAS": "La Rioja",
+        "LCAT": "La Rioja",
+        "LING": "La Rioja",
+        "LEUS": "Errioxa",
+        "LGAL": "A Rioxa",
+        "LLEO": "La Rioxa",
+        "LVAL": "La Rioja"
+    },
+    "CastillaLeon": {
+        "LAST": "Castiella y Llión",
+        "LCAS": "Castilla y León",
+        "LCAT": "Castella i Lleó",
+        "LING": "Castile and León",
+        "LEUS": "Gaztela eta Leon",
+        "LGAL": "Castela e León",
+        "LLEO": "Castiella y Llión",
+        "LVAL": "Castella i Lleó"
+    },
+    "Madrid": {
+        "LAST": "Madrid",
+        "LCAS": "Madrid",
+        "LCAT": "Madrid",
+        "LING": "Madrid",
+        "LEUS": "Madril",
+        "LGAL": "Madrid",
+        "LLEO": "Madrid",
+        "LVAL": "Madrid"
+    },
+    "Baleares": {
+        "LAST": "Islles Baleares",
+        "LCAS": "Illes Balears",
+        "LCAT": "Illes Balears",
+        "LING": "Balearic Islands",
+        "LEUS": "Balear Uharteak",
+        "LGAL": "Illas Baleares",
+        "LLEO": "Islas Baleares",
+        "LVAL": "Illes Balears"
+    },
+    "Valencia": {
+        "LAST": "Comunidá Valenciana",
+        "LCAS": "Comunidad Valenciana",
+        "LCAT": "Comunitat Valenciana",
+        "LING": "Valencian Community",
+        "LEUS": "Valentziako Erkidegoa",
+        "LGAL": "Comunidade Valenciana",
+        "LLEO": "Comunidá Valenciana",
+        "LVAL": "Comunitat Valenciana"
+    },
+    "CastillaMancha": {
+        "LAST": "Castiella-La Mancha",
+        "LCAS": "Castilla La Mancha",
+        "LCAT": "Castella-la Manxa",
+        "LING": "Castilla-La Mancha",
+        "LEUS": "Gaztela-Mantxa",
+        "LGAL": "Castela-A Mancha",
+        "LLEO": "Castiella-La Mancha",
+        "LVAL": "Castella-la Manxa"
+    },
+    "Extremadura": {
+        "LAST": "Estremadura",
+        "LCAS": "Extremadura",
+        "LCAT": "Extremadura",
+        "LING": "Extremadura",
+        "LEUS": "Extremadura",
+        "LGAL": "Estremadura",
+        "LLEO": "Estremadura",
+        "LVAL": "Extremadura"
+    },
+    "Andalucia": {
+        "LAST": "Andalucía",
+        "LCAS": "Andalucía",
+        "LCAT": "Andalusia",
+        "LING": "Andalusia",
+        "LEUS": "Andaluzia",
+        "LGAL": "Andalucía",
+        "LLEO": "Andalucía",
+        "LVAL": "Andalusia"
+    },
+    "Murcia": {
+        "LAST": "Rexón de Murcia",
+        "LCAS": "Región de Murcia",
+        "LCAT": "Regió de Múrcia",
+        "LING": "Region of Murcia",
+        "LEUS": "Murtziako Eskualdea",
+        "LGAL": "Rexión de Murcia",
+        "LLEO": "Rexión de Murcia",
+        "LVAL": "Regió de Múrcia"
+    },
+    "Canarias": {
+        "LAST": "Islles Canaries",
+        "LCAS": "Islas Canarias",
+        "LCAT": "Illes Canàries",
+        "LING": "Canary Islands",
+        "LEUS": "Kanariar Uharteak",
+        "LGAL": "Illas Canarias",
+        "LLEO": "Islas Canarias",
+        "LVAL": "Illes Canàries"
+    },
+    "Ceuta": {
+        "LAST": "Ceuta",
+        "LCAS": "Ceuta",
+        "LCAT": "Ceuta",
+        "LING": "Ceuta",
+        "LEUS": "Ceuta",
+        "LGAL": "Ceuta",
+        "LLEO": "Ceuta",
+        "LVAL": "Ceuta"
+    },
+    "Melilla": {
+        "LAST": "Melilla",
+        "LCAS": "Melilla",
+        "LCAT": "Melilla",
+        "LING": "Melilla",
+        "LEUS": "Melilla",
+        "LGAL": "Melilla",
+        "LLEO": "Melilla",
+        "LVAL": "Melilla"
+    },
+    "CeutaMelilla": {
+        "LAST": "Ceuta y Melilla",
+        "LCAS": "Ceuta y Melilla",
+        "LCAT": "Ceuta i Melilla",
+        "LING": "Ceuta and Melilla",
+        "LEUS": "Ceuta eta Melilla",
+        "LGAL": "Ceuta e Melilla",
+        "LLEO": "Ceuta y Melilla",
+        "LVAL": "Ceuta i Melilla"
+    }
+};
+
+function traducirComunidades(idioma = idiomaGuardado()) {
+    //Menú de filtros
+    document.querySelectorAll(".CCAABD a[id]").forEach((a) => {
+        const nombres = COMUNIDADES_I18N[a.id];
+        if (nombres) a.textContent = nombres[idioma.codigo];
+    });
+
+    //Tarjetas de la página de comunidades
+    if (!location.pathname.includes("BDComunidades")) return;
+    document.querySelectorAll(".GaleriaTarjetas p.nombre").forEach((p) => {
+        //la primera vez se guarda el id a partir del nombre en castellano
+        p.dataset.ccaa ??= Object.keys(COMUNIDADES_I18N).find((id) => COMUNIDADES_I18N[id].LCAS === p.textContent) ?? "";
+        const nombres = COMUNIDADES_I18N[p.dataset.ccaa];
+        if (nombres) p.textContent = nombres[idioma.codigo];
+    });
+}
+
+//Las tarjetas se crean más tarde: se traducen al aparecer
+const galeriaCCAA = document.querySelector(".GaleriaTarjetas");
+if (galeriaCCAA) new MutationObserver(() => traducirComunidades()).observe(galeriaCCAA, { childList: true });
+
 function traducirPagina(idioma = idiomaGuardado()) {
     document.documentElement.lang = idioma.lang;
     document.querySelectorAll("[data-i18n]").forEach((el) => {
         const texto = idioma.textos[el.dataset.i18n];
         if (texto !== undefined) el.textContent = texto;
     });
+    traducirComunidades(idioma);
 }
 
 //Si el idioma cambia en la página principal, se actualiza el iframe
