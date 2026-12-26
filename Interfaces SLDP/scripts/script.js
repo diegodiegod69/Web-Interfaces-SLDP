@@ -1226,6 +1226,11 @@ const COMUNIDADES_I18N = {
     }
 };
 
+//Las comunidades también se pueden usar con data-i18n="id"
+jsonWeb.forEach((l) => {
+    for (const [id, nombres] of Object.entries(COMUNIDADES_I18N)) l.textos[id] = nombres[l.codigo];
+});
+
 function traducirComunidades(idioma = idiomaGuardado()) {
     //Menú de filtros
     document.querySelectorAll(".CCAABD a[id]").forEach((a) => {
