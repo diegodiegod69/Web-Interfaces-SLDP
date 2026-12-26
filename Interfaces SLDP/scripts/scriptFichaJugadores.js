@@ -1,5 +1,15 @@
 // Ficha de un jugador: FichaJugadores.html?id=...
 (() => {
+
+// Etiqueta traducible + dato; o mensaje traducible sin dato
+function rotular(el, clave, valor) {
+    const etiqueta = document.createElement("span");
+    etiqueta.dataset.i18n = clave;
+    etiqueta.textContent = tr(clave);
+    el.removeAttribute("data-i18n");
+    el.replaceChildren(etiqueta);
+    if (valor !== undefined) el.append(": ", String(valor));
+}
     const BASE = "https://raw.githubusercontent.com/diegodiegod69/SLDP-RESOURCES/refs/heads/main/";
     const DATOS = "web%20SLDP%20(Solo%20Espa%C3%B1a)/";
     const NOMBRES = "archivos%20txt%20squads/";
@@ -295,7 +305,7 @@
 
     // El juego guarda las fechas como días desde el 14/10/1582
     function fecha(dias) {
-        if (!Number(dias)) return "Sin datos";
+        if (!Number(dias)) return tr("sinDatos");
         return new Date(Date.UTC(1582, 9, 14) + Number(dias) * 86400000)
             .toLocaleDateString("es-ES", { timeZone: "UTC", day: "2-digit", month: "2-digit", year: "numeric" });
     }
@@ -325,7 +335,7 @@
     async function iniciar() {
         const id = new URLSearchParams(location.search).get("id");
         if (!id) throw new Error("No se ha indicado ningún jugador");
-        $(".Juga").textContent = "Cargando...";
+        rotular($(".Juga"), "cargando");
 
         const [leagues, leagueLinks, playerLinks, players, teams, nombres, nombresDc, editados, minifaces, ciudades] =
             await Promise.all([
@@ -384,16 +394,16 @@
         ponerMiniface($(".MinifaceJg"), minifaces[id], comun);
         ponerImagen($(".MinifaceBg"), fondo, "Fondo de la comunidad");
         $(".Juga").textContent = comun;
-        $(".Nom").textContent = `Nombre: ${nombre || comun}`;
-        $(".Ape").textContent = `Apellidos: ${apellidos || "-"}`;
-        $(".Posicion").textContent = `Pos.: ${posicion}`;
-        $(".Posicion2").textContent = `Pos. Sec.: ${secundarias.join(", ") || "-"}`;
-        $(".FechaNac").textContent = `Nacimiento: ${fecha(jugador.birthdate)}`;
+        rotular($(".Nom"), "nombre", nombre || comun);
+        rotular($(".Ape"), "apellidos", apellidos || "-");
+        rotular($(".Posicion"), "posicion", posicion);
+        rotular($(".Posicion2"), "posSec", secundarias.join(", ") || "-");
+        rotular($(".FechaNac"), "nacimiento", fecha(jugador.birthdate));
         $(".ValGen").textContent = jugador.overallrating || "-";
 
         leerPais(jugador.nationality)
             .catch(error => console.error(error))
-            .then(pais => { $(".Nacio").textContent = `Nacionalidad: ${pais ?? "Sin datos"}`; });
+            .then(pais => { rotular($(".Nacio"), "nacionalidad", pais ?? tr("sinDatos")); });
 
         // El escudo del equipo lleva a la ficha del equipo
         const escudo = $(".EquipoInf"); // escudo de la cabecera
@@ -415,7 +425,7 @@
                 nombresDe(l.playerid).comun, minifaces[l.playerid], fondo));
 
         galeria.replaceChildren(...tarjetas);
-        if (!tarjetas.length) galeria.textContent = "No hay compañeros en la misma posición.";
+        if (!tarjetas.length) rotular(galeria, "sinCompaneros");
     }
 
     // Vuelve a la página anterior; si se entró directamente, va a la lista de jugadores

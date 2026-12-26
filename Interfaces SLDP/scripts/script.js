@@ -205,6 +205,35 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LAST/Nosotros"
         },
         "textos": {
+            "CCAA": "Rexones",
+            "Ligas": "Lligues",
+            "TituloGalTut": "Versión modding del mod",
+            "Filtros": "Filtros",
+            "Divisiones": "Divisiones",
+            "Comunidades": "Comunidaes",
+            "Regional": "Rexonal",
+            "tituloPagBD": "Base de datos SLDP",
+            "tituloPagEquipos": "Base de datos d'equipos",
+            "tituloPagJugadores": "Base de datos de xugadores",
+            "plantilla": "Plantía",
+            "companeros": "Compañeros de posición",
+            "volver": "Volver atrás",
+            "val": "VAL",
+            "fundacion": "Fundación",
+            "localizacion": "Llocalización",
+            "estadio": "Estadiu",
+            "titulos": "Títulos",
+            "nombre": "Nome",
+            "apellidos": "Apellíos",
+            "posicion": "Pos.",
+            "posSec": "Pos. sec.",
+            "nacionalidad": "Nacionalidá",
+            "nacimiento": "Nacimientu",
+            "sinDatos": "Ensin datos",
+            "cargando": "Cargando...",
+            "sinJugadores": "Esti equipu nun tien xugadores.",
+            "sinCompaneros": "Nun hai compañeros na mesma posición.",
+            "sinEquipos": "Nun hai equipos con esos filtros.",
             "bd": "Bases de datos",
             "jugadores": "Xugadores",
             "equipos": "Equipos",
@@ -278,6 +307,35 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LCAS/Nosotros"
         },
         "textos": {
+            "CCAA": "Regiones",
+            "Ligas": "Ligas",
+            "TituloGalTut": "Versión Modding del Mod",
+            "Filtros": "Filtros",
+            "Divisiones": "Divisiones",
+            "Comunidades": "Comunidades",
+            "Regional": "Regional",
+            "tituloPagBD": "Base de Datos SLDP",
+            "tituloPagEquipos": "Base Datos Equipos",
+            "tituloPagJugadores": "Base Datos Jugadores",
+            "plantilla": "Plantilla",
+            "companeros": "Compañeros de posición",
+            "volver": "Volver Atrás",
+            "val": "VAL",
+            "fundacion": "Fundación",
+            "localizacion": "Localización",
+            "estadio": "Estadio",
+            "titulos": "Títulos",
+            "nombre": "Nombre",
+            "apellidos": "Apellidos",
+            "posicion": "Pos.",
+            "posSec": "Pos. Sec.",
+            "nacionalidad": "Nacionalidad",
+            "nacimiento": "Nacimiento",
+            "sinDatos": "Sin datos",
+            "cargando": "Cargando...",
+            "sinJugadores": "Este equipo no tiene jugadores.",
+            "sinCompaneros": "No hay compañeros en la misma posición.",
+            "sinEquipos": "No hay equipos con esos filtros.",
             "bd": "Bases de datos",
             "jugadores": "Jugadores",
             "equipos": "Equipos",
@@ -351,6 +409,35 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LCAT/Nosotros"
         },
         "textos": {
+            "CCAA": "Regions",
+            "Ligas": "Lligues",
+            "TituloGalTut": "Versió modding del mod",
+            "Filtros": "Filtres",
+            "Divisiones": "Divisions",
+            "Comunidades": "Comunitats",
+            "Regional": "Regional",
+            "tituloPagBD": "Base de dades SLDP",
+            "tituloPagEquipos": "Base de dades d'equips",
+            "tituloPagJugadores": "Base de dades de jugadors",
+            "plantilla": "Plantilla",
+            "companeros": "Companys de posició",
+            "volver": "Tornar enrere",
+            "val": "VAL",
+            "fundacion": "Fundació",
+            "localizacion": "Localització",
+            "estadio": "Estadi",
+            "titulos": "Títols",
+            "nombre": "Nom",
+            "apellidos": "Cognoms",
+            "posicion": "Pos.",
+            "posSec": "Pos. sec.",
+            "nacionalidad": "Nacionalitat",
+            "nacimiento": "Naixement",
+            "sinDatos": "Sense dades",
+            "cargando": "Carregant...",
+            "sinJugadores": "Aquest equip no té jugadors.",
+            "sinCompaneros": "No hi ha companys en la mateixa posició.",
+            "sinEquipos": "No hi ha equips amb aquests filtres.",
             "bd": "Bases de dades",
             "jugadores": "Jugadors",
             "equipos": "Equips",
@@ -424,6 +511,35 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LING/Nosotros"
         },
         "textos": {
+            "CCAA": "Regions",
+            "Ligas": "Leagues",
+            "TituloGalTut": "Modding version of the mod",
+            "Filtros": "Filters",
+            "Divisiones": "Divisions",
+            "Comunidades": "Communities",
+            "Regional": "Regional",
+            "tituloPagBD": "SLDP Database",
+            "tituloPagEquipos": "Teams Database",
+            "tituloPagJugadores": "Players Database",
+            "plantilla": "Squad",
+            "companeros": "Players in the same position",
+            "volver": "Go back",
+            "val": "OVR",
+            "fundacion": "Founded",
+            "localizacion": "Location",
+            "estadio": "Stadium",
+            "titulos": "Titles",
+            "nombre": "Name",
+            "apellidos": "Surname",
+            "posicion": "Pos.",
+            "posSec": "Sec. pos.",
+            "nacionalidad": "Nationality",
+            "nacimiento": "Date of birth",
+            "sinDatos": "No data",
+            "cargando": "Loading...",
+            "sinJugadores": "This team has no players.",
+            "sinCompaneros": "There are no players in the same position.",
+            "sinEquipos": "No teams match these filters.",
             "bd": "Databases",
             "jugadores": "Players",
             "equipos": "Teams",
@@ -497,6 +613,35 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LEUS/Nosotros"
         },
         "textos": {
+            "CCAA": "Eskualdeak",
+            "Ligas": "Ligak",
+            "TituloGalTut": "Moddaren modding bertsioa",
+            "Filtros": "Iragazkiak",
+            "Divisiones": "Mailak",
+            "Comunidades": "Erkidegoak",
+            "Regional": "Eskualdekoa",
+            "tituloPagBD": "SLDP datu-basea",
+            "tituloPagEquipos": "Taldeen datu-basea",
+            "tituloPagJugadores": "Jokalarien datu-basea",
+            "plantilla": "Taldekideak",
+            "companeros": "Posizio bereko jokalariak",
+            "volver": "Atzera itzuli",
+            "val": "BAL",
+            "fundacion": "Sorrera",
+            "localizacion": "Kokapena",
+            "estadio": "Estadioa",
+            "titulos": "Tituluak",
+            "nombre": "Izena",
+            "apellidos": "Abizenak",
+            "posicion": "Pos.",
+            "posSec": "Bigarren pos.",
+            "nacionalidad": "Nazionalitatea",
+            "nacimiento": "Jaiotza-data",
+            "sinDatos": "Daturik ez",
+            "cargando": "Kargatzen...",
+            "sinJugadores": "Talde honek ez du jokalaririk.",
+            "sinCompaneros": "Ez dago posizio bereko jokalaririk.",
+            "sinEquipos": "Ez dago iragazki horiek betetzen dituen talderik.",
             "bd": "Datu-baseak",
             "jugadores": "Jokalariak",
             "equipos": "Taldeak",
@@ -570,6 +715,35 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LGAL/Nosotros"
         },
         "textos": {
+            "CCAA": "Rexións",
+            "Ligas": "Ligas",
+            "TituloGalTut": "Versión modding do mod",
+            "Filtros": "Filtros",
+            "Divisiones": "Divisións",
+            "Comunidades": "Comunidades",
+            "Regional": "Rexional",
+            "tituloPagBD": "Base de datos SLDP",
+            "tituloPagEquipos": "Base de datos de equipos",
+            "tituloPagJugadores": "Base de datos de xogadores",
+            "plantilla": "Cadro",
+            "companeros": "Compañeiros de posición",
+            "volver": "Volver atrás",
+            "val": "VAL",
+            "fundacion": "Fundación",
+            "localizacion": "Localización",
+            "estadio": "Estadio",
+            "titulos": "Títulos",
+            "nombre": "Nome",
+            "apellidos": "Apelidos",
+            "posicion": "Pos.",
+            "posSec": "Pos. sec.",
+            "nacionalidad": "Nacionalidade",
+            "nacimiento": "Nacemento",
+            "sinDatos": "Sen datos",
+            "cargando": "Cargando...",
+            "sinJugadores": "Este equipo non ten xogadores.",
+            "sinCompaneros": "Non hai compañeiros na mesma posición.",
+            "sinEquipos": "Non hai equipos con eses filtros.",
             "bd": "Bases de datos",
             "jugadores": "Xogadores",
             "equipos": "Clubes",
@@ -643,6 +817,35 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LLEO/Nosotros"
         },
         "textos": {
+            "CCAA": "Rexiones",
+            "Ligas": "Ligas",
+            "TituloGalTut": "Versión modding del mod",
+            "Filtros": "Filtros",
+            "Divisiones": "Divisiones",
+            "Comunidades": "Comunidades",
+            "Regional": "Rexional",
+            "tituloPagBD": "Base de datos SLDP",
+            "tituloPagEquipos": "Base de datos d'equipos",
+            "tituloPagJugadores": "Base de datos de xugadores",
+            "plantilla": "Prantiella",
+            "companeros": "Compañeiros de posición",
+            "volver": "Volver atrás",
+            "val": "VAL",
+            "fundacion": "Fundación",
+            "localizacion": "Llocalización",
+            "estadio": "Estadiu",
+            "titulos": "Títulos",
+            "nombre": "Nome",
+            "apellidos": "Apellidos",
+            "posicion": "Pos.",
+            "posSec": "Pos. sec.",
+            "nacionalidad": "Nacionalidá",
+            "nacimiento": "Nacimientu",
+            "sinDatos": "Sin datos",
+            "cargando": "Cargando...",
+            "sinJugadores": "Esti equipu nun tien xugadores.",
+            "sinCompaneros": "Nun hai compañeiros na mesma posición.",
+            "sinEquipos": "Nun hai equipos con esos filtros.",
             "bd": "Bases de datos",
             "jugadores": "Xugadores",
             "equipos": "Equipos",
@@ -716,6 +919,35 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LVAL/Nosotros"
         },
         "textos": {
+            "CCAA": "Regions",
+            "Ligas": "Lligues",
+            "TituloGalTut": "Versió modding del mod",
+            "Filtros": "Filtres",
+            "Divisiones": "Divisions",
+            "Comunidades": "Comunitats",
+            "Regional": "Regional",
+            "tituloPagBD": "Base de dades SLDP",
+            "tituloPagEquipos": "Base de dades d'equips",
+            "tituloPagJugadores": "Base de dades de jugadors",
+            "plantilla": "Plantilla",
+            "companeros": "Companys de posició",
+            "volver": "Tornar arrere",
+            "val": "VAL",
+            "fundacion": "Fundació",
+            "localizacion": "Localització",
+            "estadio": "Estadi",
+            "titulos": "Títols",
+            "nombre": "Nom",
+            "apellidos": "Cognoms",
+            "posicion": "Pos.",
+            "posSec": "Pos. sec.",
+            "nacionalidad": "Nacionalitat",
+            "nacimiento": "Naiximent",
+            "sinDatos": "Sense dades",
+            "cargando": "Carregant...",
+            "sinJugadores": "Este equip no té jugadors.",
+            "sinCompaneros": "No hi ha companys en la mateixa posició.",
+            "sinEquipos": "No hi ha equips amb eixos filtres.",
             "bd": "Bases de dades",
             "jugadores": "Jugadors",
             "equipos": "Equips",
@@ -779,10 +1011,34 @@ const jsonWeb = [
     }
 ];
 
+//Traducción compartida (también para las páginas que no tienen selector)
+function idiomaGuardado() {
+    let codigo = "LCAS";
+    try { codigo = localStorage.getItem("idiomaSLDP") || "LCAS"; } catch (e) { }
+    return jsonWeb.find((l) => l.codigo === codigo) || jsonWeb.find((l) => l.codigo === "LCAS");
+}
+
+function tr(clave) {
+    return idiomaGuardado().textos[clave] ?? clave;
+}
+
+function traducirPagina(idioma = idiomaGuardado()) {
+    document.documentElement.lang = idioma.lang;
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const texto = idioma.textos[el.dataset.i18n];
+        if (texto !== undefined) el.textContent = texto;
+    });
+}
+
+//Si el idioma cambia en la página principal, se actualiza el iframe
+window.addEventListener("storage", (e) => {
+    if (e.key === "idiomaSLDP") traducirPagina();
+});
+
 //Selector Idiomas Web
 function iniciarSelectorIdioma() {
     const selectorIdioma = document.querySelector("div.BanderaIdioma");
-    if (!selectorIdioma) return;                   // esta página no tiene el selector
+    if (!selectorIdioma) { traducirPagina(); return; }   // sin selector: solo traducir
 
     const lista = selectorIdioma.querySelector(".SelecBan");
     const banderaActual = document.querySelector("#BanderaActual img");
@@ -793,12 +1049,7 @@ function iniciarSelectorIdioma() {
 
         banderaActual.src = idioma.bandera;
         banderaActual.alt = idioma.nombre;
-        document.documentElement.lang = idioma.lang;
-
-        document.querySelectorAll("[data-i18n]").forEach((el) => {
-            const texto = idioma.textos[el.dataset.i18n];
-            if (texto !== undefined) el.textContent = texto;
-        });
+        traducirPagina(idioma);
 
         // Botones de la cabecera (imagen normal .webp / imagen hover .png)
         for (const id in idioma.botones) {

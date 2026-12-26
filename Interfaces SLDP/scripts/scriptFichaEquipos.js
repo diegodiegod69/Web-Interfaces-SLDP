@@ -1,5 +1,15 @@
 // Ficha de un equipo: PlantillasBD/FichaEquipos.html?id=...
 (() => {
+
+// Etiqueta traducible + dato; o mensaje traducible sin dato
+function rotular(el, clave, valor) {
+    const etiqueta = document.createElement("span");
+    etiqueta.dataset.i18n = clave;
+    etiqueta.textContent = tr(clave);
+    el.removeAttribute("data-i18n");
+    el.replaceChildren(etiqueta);
+    if (valor !== undefined) el.append(": ", String(valor));
+}
     const BASE = "https://raw.githubusercontent.com/diegodiegod69/SLDP-RESOURCES/refs/heads/main/";
     const DATOS = "web%20SLDP%20(Solo%20Espa%C3%B1a)/";
     const NOMBRES = "archivos%20txt%20squads/";
@@ -293,8 +303,8 @@
         document.title = `${nombre} | SLDP`;
         ponerImagen($(".EsEq"), `${BASE}Teams/normals/l${id}.png`, `Escudo ${nombre}`);
         $(".NomEq").textContent = nombre;
-        $(".Fun").textContent = `Fundación: ${Number(equipo.foundationyear) || "Sin datos"}`;
-        $(".Ciu").textContent = `Localización: ${ciudad ?? "Sin datos"}`;
+        rotular($(".Fun"), "fundacion", Number(equipo.foundationyear) || tr("sinDatos"));
+        rotular($(".Ciu"), "localizacion", ciudad ?? tr("sinDatos"));
         $(".ValGen").textContent = equipo.overallrating || "-";
 
         const titulos = [
@@ -303,7 +313,7 @@
         ].filter(([, n]) => Number(n) > 0);
         const total = titulos.reduce((suma, [, n]) => suma + Number(n), 0);
         const detalle = titulos.map(([t, n]) => `${t}: ${n}`).join(", ");
-        $(".Tit").textContent = `Títulos: ${total}` + (detalle ? ` (${detalle})` : "");
+        rotular($(".Tit"), "titulos", total + (detalle ? ` (${detalle})` : ""));
     }
 
     function mostrarDivision(liga) {
@@ -347,7 +357,7 @@
 
     async function mostrarPlantilla(id, fondo) {
         const galeria = $(".GaleriaPlantilla");
-        galeria.textContent = "Cargando...";
+        rotular(galeria, "cargando");
 
         const [links, players, nombres, nombresDc, editados, minifaces] = await Promise.all([
             leerTabla(DATOS, "teamplayerlinks.txt"),
@@ -381,13 +391,13 @@
                 l.jerseynumber, minifaces[l.playerid], fondo));
 
         galeria.replaceChildren(...tarjetas);
-        if (!tarjetas.length) galeria.textContent = "Este equipo no tiene jugadores.";
+        if (!tarjetas.length) rotular(galeria, "sinJugadores");
     }
 
     async function iniciar() {
         const id = new URLSearchParams(location.search).get("id");
         if (!id) throw new Error("No se ha indicado ningún equipo");
-        $(".NomEq").textContent = "Cargando...";
+        rotular($(".NomEq"), "cargando");
 
         const [leagues, leagueLinks, teams, estadios, ciudades] = await Promise.all([
             leerTabla(DATOS, "leagues.txt"),
@@ -414,7 +424,7 @@
         const idEstadio = estadios.find(s => s.teamid === id)?.stadiumid;
         leerNombreEstadio(idEstadio)
             .catch(error => console.error(error))
-            .then(estadio => { $(".Est").textContent = `Estadio: ${estadio ?? "Sin datos"}`; });
+            .then(estadio => { rotular($(".Est"), "estadio", estadio ?? tr("sinDatos")); });
 
         const bandera = region && DATOS_REGION[region];
         const fondo = bandera

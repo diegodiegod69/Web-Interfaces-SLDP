@@ -1,4 +1,14 @@
 (() => {
+
+// Etiqueta traducible + dato; o mensaje traducible sin dato
+function rotular(el, clave, valor) {
+    const etiqueta = document.createElement("span");
+    etiqueta.dataset.i18n = clave;
+    etiqueta.textContent = tr(clave);
+    el.removeAttribute("data-i18n");
+    el.replaceChildren(etiqueta);
+    if (valor !== undefined) el.append(": ", String(valor));
+}
 const BASE = "https://raw.githubusercontent.com/diegodiegod69/SLDP-RESOURCES/refs/heads/main/";
 const DATOS = "web%20SLDP%20(Solo%20Espa%C3%B1a)/";
 const NOMBRES = "archivos%20txt%20squads/";
@@ -303,7 +313,7 @@ function crearTarjeta(idJugador, idEquipo, jugador, nombre, miniface, bandera) {
 
 async function iniciar() {
     const galeria = document.querySelector(".GaleriaTarjetas");
-    galeria.textContent = "Cargando...";
+    rotular(galeria, "cargando");
 
     const [leagues, leagueLinks, playerLinks, players, teams, nombres, nombresDc, editados, minifaces, ciudades, banderas] =
         await Promise.all([
@@ -381,7 +391,7 @@ async function iniciar() {
         const fragmento = document.createDocumentFragment();
         fragmento.append(...tarjetas);
         galeria.replaceChildren(fragmento);
-        if (!tarjetas.length) galeria.textContent = "No hay equipos con esos filtros.";
+        if (!tarjetas.length) rotular(galeria, "sinEquipos");
     };
     pintar();
 }
