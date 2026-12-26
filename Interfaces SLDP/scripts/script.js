@@ -1030,7 +1030,7 @@ const COMUNIDADES_I18N = {
         "LCAT": "Galícia",
         "LING": "Galicia",
         "LEUS": "Galizia",
-        "LGAL": "Galicia",
+        "LGAL": "Galiza",
         "LLEO": "Galicia",
         "LVAL": "Galícia"
     },
