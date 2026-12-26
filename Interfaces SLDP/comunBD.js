@@ -58,6 +58,7 @@ function arreglarAcentos(texto) {
             const tarjeta = document.createElement("a");
             tarjeta.className = "tarjeta simple";
             tarjeta.href = e.enlace;
+            tarjeta.target = "_top"; // abre en la página completa, no dentro del iframe
             if (e.fondo) { // va primero para quedar detrás
                 const bg = document.createElement("img");
                 bg.className = "Fotobg";

@@ -12,7 +12,7 @@
 
         if (!enlace) return console.error("No hay ningún enlace con data-value-tipo =", tipo);
         console.log("navegacionBD:", tipo, enlace.dataset.value);
-        iframe.src = enlace.dataset.value;
+        iframe.src = enlace.dataset.value + location.search; // pasa los filtros a la plantilla
     }
 
     // Funciona esté donde esté la etiqueta <script>

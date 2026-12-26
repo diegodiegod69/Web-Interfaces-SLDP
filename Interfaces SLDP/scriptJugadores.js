@@ -282,8 +282,8 @@ function crearMiniface(ruta) {
 function crearTarjeta(idJugador, idEquipo, jugador, nombre, miniface, bandera) {
     const tarjeta = document.createElement("a");
     tarjeta.className = "tarjeta";
-    tarjeta.href = `FichaJugadores.html?id=${idJugador}`;
-
+    const FichaTec = `FichaJugadores.html?id=${idJugador}`;
+    tarjeta.setAttribute("href",FichaTec)
     const epm = document.createElement("div");
     epm.className = "EPM";
     epm.append(

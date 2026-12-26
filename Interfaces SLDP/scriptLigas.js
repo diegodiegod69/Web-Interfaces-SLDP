@@ -10,6 +10,10 @@
     // Nombre que se muestra según la columna "level" de leagues.txt
     const NOMBRES = { 1: "LaLiga", 2: "LaLiga Hypermotion", 3: "1ºRFEF", 4: "2ºRFEF", 5: "3ºRFEF", 6: "Regional" };
 
+    // Id del filtro de división en la base de datos de equipos
+    const FILTROS = { "LaLiga": "LaLiga", "LaLiga Hypermotion": "LaLiga2", "1ºRFEF": "1RFEF",
+        "2ºRFEF": "2RFEF", "3ºRFEF": "3RFEF", "Regional": "Regional" };
+
     const esFemenina = l => l.iswomencompetition === "1" ||
         /femen|women|femin|liga f\b/i.test(l.leaguename);
 
@@ -29,6 +33,6 @@
         const logo = logos.find(x => x.nombre.replace(/^\D*?(?=\d+$)/, "") === l.leagueid)
             ?? logos.find(x => [l.leaguename, nombre].map(BD.limpiar).includes(BD.limpiar(x.nombre)));
         if (!logo) console.warn("Liga sin logo:", l.leagueid, l.leaguename);
-        return { nombre, logo: logo?.url, enlace: `FichaLigas.html?id=${l.leagueid}` };
+        return { nombre, logo: logo?.url, enlace: `../BaseDatosPlantillaBase.html?tipo=Equipos&division=${FILTROS[nombre]}` };
     }));
 })().catch(error => console.error(error));

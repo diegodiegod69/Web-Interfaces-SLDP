@@ -23,6 +23,9 @@
         if (!logo) console.warn("Comunidad sin logo:", nombre);
         const bandera = banderas.find(x => validos.includes(BD.limpiar(x.nombre).replace(/bandera|flag/g, "")));
         if (!bandera) console.warn("Comunidad sin bandera:", nombre);
-        return { nombre, logo: logo?.url, fondo: bandera?.url, enlace: `FichaComunidades.html?id=${encodeURIComponent(id)}` };
+        // Ceuta y Melilla comparten filtro en la base de datos de equipos
+        const filtro = id === "Ceuta" || id === "Melilla" ? "CeutaMelilla" : id;
+        return { nombre, logo: logo?.url, fondo: bandera?.url,
+            enlace: `../BaseDatosPlantillaBase.html?tipo=Equipos&comunidad=${encodeURIComponent(filtro)}` };
     }));
 })().catch(error => console.error(error));

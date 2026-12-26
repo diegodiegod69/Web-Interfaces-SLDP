@@ -26,7 +26,7 @@ let jsonlenguas = [
     {
         "codigo": "LCAS",
         "nombre": "Castellano",
-        "bandera": "Lenguas/FCas.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FCas.png",
         "textos": {
             "tituloForm": "Formulario de Errores",
             "lblLengua": "Lengua del formulario",
@@ -44,7 +44,7 @@ let jsonlenguas = [
     {
         "codigo": "LGAL",
         "nombre": "Galego",
-        "bandera": "Lenguas/FGal.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FGal.png",
         "textos": {
             "tituloForm": "Formulario de Erros",
             "lblLengua": "Lingua do formulario",
@@ -62,7 +62,7 @@ let jsonlenguas = [
     {
         "codigo": "LCAT",
         "nombre": "Català",
-        "bandera": "Lenguas/FCat.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FCat.png",
         "textos": {
             "tituloForm": "Formulari d'Errors",
             "lblLengua": "Llengua del formulari",
@@ -80,7 +80,7 @@ let jsonlenguas = [
     {
         "codigo": "LVAL",
         "nombre": "Valencià",
-        "bandera": "Lenguas/FVal.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FVal.png",
         "textos": {
             "tituloForm": "Formulari d'Errors",
             "lblLengua": "Llengua del formulari",
@@ -98,7 +98,7 @@ let jsonlenguas = [
     {
         "codigo": "LAST",
         "nombre": "Asturianu",
-        "bandera": "Lenguas/FAst.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FAst.png",
         "textos": {
             "tituloForm": "Formulariu d'Errores",
             "lblLengua": "Llingua del formulariu",
@@ -116,7 +116,7 @@ let jsonlenguas = [
     {
         "codigo": "LLEO",
         "nombre": "Llïonés",
-        "bandera": "Lenguas/FLeo.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FLeo.png",
         "textos": {
             "tituloForm": "Formulariu d'Errores",
             "lblLengua": "Llingua del formulariu",
@@ -134,7 +134,7 @@ let jsonlenguas = [
     {
         "codigo": "LEUS",
         "nombre": "Euskara",
-        "bandera": "Lenguas/FEus.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FEus.png",
         "textos": {
             "tituloForm": "Erroreen Inprimakia",
             "lblLengua": "Inprimakiaren hizkuntza",
@@ -152,7 +152,7 @@ let jsonlenguas = [
     {
         "codigo": "LING",
         "nombre": "English",
-        "bandera": "Lenguas/FEng.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FEng.png",
         "textos": {
             "tituloForm": "Error Form",
             "lblLengua": "Form Language",
@@ -197,12 +197,12 @@ const jsonWeb = [
         "codigo": "LAST",
         "nombre": "Asturianu",
         "lang": "ast",
-        "bandera": "Lenguas/FAst.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FAst.png",
         "botones": {
-            "Discord": "botones/Discord",
-            "Twitter": "botones/Twitter",
-            "Recursos": "botones/botones-idiomas/LAST/Recursos",
-            "Nosotros": "botones/botones-idiomas/LAST/Nosotros"
+            "Discord": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Discord",
+            "Twitter": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Twitter",
+            "Recursos": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LAST/Recursos",
+            "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LAST/Nosotros"
         },
         "textos": {
             "bd": "Bases de datos",
@@ -270,12 +270,12 @@ const jsonWeb = [
         "codigo": "LCAS",
         "nombre": "Castellano",
         "lang": "es",
-        "bandera": "Lenguas/FCas.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FCas.png",
         "botones": {
-            "Discord": "botones/Discord",
-            "Twitter": "botones/Twitter",
-            "Recursos": "botones/botones-idiomas/LCAS/Recursos",
-            "Nosotros": "botones/botones-idiomas/LCAS/Nosotros"
+              "Discord": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Discord",
+            "Twitter": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Twitter",
+            "Recursos": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LCAS/Recursos",
+            "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LCAS/Nosotros"
         },
         "textos": {
             "bd": "Bases de datos",
@@ -343,12 +343,12 @@ const jsonWeb = [
         "codigo": "LCAT",
         "nombre": "Català",
         "lang": "ca",
-        "bandera": "Lenguas/FCat.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FCat.png",
         "botones": {
-            "Discord": "botones/Discord",
-            "Twitter": "botones/Twitter",
-            "Recursos": "botones/botones-idiomas/LCAT/Recursos",
-            "Nosotros": "botones/botones-idiomas/LCAT/Nosotros"
+              "Discord": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Discord",
+            "Twitter": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Twitter",
+            "Recursos": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LCAT/Recursos",
+            "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LCAT/Nosotros"
         },
         "textos": {
             "bd": "Bases de dades",
@@ -416,12 +416,12 @@ const jsonWeb = [
         "codigo": "LING",
         "nombre": "English",
         "lang": "en",
-        "bandera": "Lenguas/FEng.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FEng.png",
         "botones": {
-            "Discord": "botones/Discord",
-            "Twitter": "botones/Twitter",
-            "Recursos": "botones/botones-idiomas/LING/Recursos",
-            "Nosotros": "botones/botones-idiomas/LING/Nosotros"
+              "Discord": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Discord",
+            "Twitter": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Twitter",
+            "Recursos": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LING/Recursos",
+            "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LING/Nosotros"
         },
         "textos": {
             "bd": "Databases",
@@ -489,12 +489,12 @@ const jsonWeb = [
         "codigo": "LEUS",
         "nombre": "Euskara",
         "lang": "eu",
-        "bandera": "Lenguas/FEus.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FEus.png",
         "botones": {
-            "Discord": "botones/Discord",
-            "Twitter": "botones/Twitter",
-            "Recursos": "botones/botones-idiomas/LEUS/Recursos",
-            "Nosotros": "botones/botones-idiomas/LEUS/Nosotros"
+              "Discord": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Discord",
+            "Twitter": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Twitter",
+            "Recursos": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LEUS/Recursos",
+            "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LEUS/Nosotros"
         },
         "textos": {
             "bd": "Datu-baseak",
@@ -562,12 +562,12 @@ const jsonWeb = [
         "codigo": "LGAL",
         "nombre": "Galego",
         "lang": "gl",
-        "bandera": "Lenguas/FGal.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FGal.png",
         "botones": {
-            "Discord": "botones/Discord",
-            "Twitter": "botones/Twitter",
-            "Recursos": "botones/botones-idiomas/LGAL/Recursos",
-            "Nosotros": "botones/botones-idiomas/LGAL/Nosotros"
+              "Discord": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Discord",
+            "Twitter": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Twitter",
+            "Recursos": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LGAL/Recursos",
+            "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LGAL/Nosotros"
         },
         "textos": {
             "bd": "Bases de datos",
@@ -635,12 +635,12 @@ const jsonWeb = [
         "codigo": "LLEO",
         "nombre": "Llïonés",
         "lang": "ast",
-        "bandera": "Lenguas/FLeo.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FLeo.png",
         "botones": {
-            "Discord": "botones/Discord",
-            "Twitter": "botones/Twitter",
-            "Recursos": "botones/botones-idiomas/LLEO/Recursos",
-            "Nosotros": "botones/botones-idiomas/LLEO/Nosotros"
+              "Discord": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Discord",
+            "Twitter": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Twitter",
+            "Recursos": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LLEO/Recursos",
+            "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LLEO/Nosotros"
         },
         "textos": {
             "bd": "Bases de datos",
@@ -708,12 +708,12 @@ const jsonWeb = [
         "codigo": "LVAL",
         "nombre": "Valencià",
         "lang": "ca-valencia",
-        "bandera": "Lenguas/FVal.png",
+        "bandera": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/Lenguas/FVal.png",
         "botones": {
-            "Discord": "botones/Discord",
-            "Twitter": "botones/Twitter",
-            "Recursos": "botones/botones-idiomas/LVAL/Recursos",
-            "Nosotros": "botones/botones-idiomas/LVAL/Nosotros"
+              "Discord": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Discord",
+            "Twitter": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/Twitter",
+            "Recursos": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LVAL/Recursos",
+            "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LVAL/Nosotros"
         },
         "textos": {
             "bd": "Bases de dades",
