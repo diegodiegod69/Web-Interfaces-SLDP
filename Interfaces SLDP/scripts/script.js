@@ -1364,6 +1364,8 @@ function iniciarDescarga() {
         else enlace.removeAttribute("href");
         enlace.classList.toggle("deshabilitado", !activo);
         enlace.setAttribute("aria-disabled", String(!activo));
+        enlace.setAttribute("href", "https://mega.nz/file/XCojTaJL#aJfp_E7DupkiUep1L6DDrE7qanZPTlQaRvz6u1nuHBM");
+
     }
 
     function actualizarContador() {
