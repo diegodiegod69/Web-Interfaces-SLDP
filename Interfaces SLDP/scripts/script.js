@@ -1360,6 +1360,8 @@ function iniciarDescarga() {
 
     function actualizarEnlace() {
         const activo = terminado || check.checked;
+        if (activo) enlace.href = enlace.dataset.href;
+        else
         enlace.classList.toggle("deshabilitado", !activo);
         enlace.setAttribute("aria-disabled", String(!activo));
 
