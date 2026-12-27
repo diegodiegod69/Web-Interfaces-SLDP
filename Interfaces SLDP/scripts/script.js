@@ -1360,11 +1360,10 @@ function iniciarDescarga() {
 
     function actualizarEnlace() {
         const activo = terminado || check.checked;
-        if (activo) enlace.href = enlace.dataset.href;
-        else
+        if (activo) enlace.href =   "https://transfer.it/t/I1EctRtyFLDS";
+        else enlace.removeAttribute("href");
         enlace.classList.toggle("deshabilitado", !activo);
         enlace.setAttribute("aria-disabled", String(!activo));
-
     }
 
     function actualizarContador() {
