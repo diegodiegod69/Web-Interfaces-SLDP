@@ -205,35 +205,6 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LAST/Nosotros"
         },
         "textos": {
-            "CCAA": "Rexones",
-            "Ligas": "Lligues",
-            "TituloGalTut": "Versión modding del mod",
-            "Filtros": "Filtros",
-            "Divisiones": "Divisiones",
-            "Comunidades": "Comunidaes",
-            "Regional": "Rexonal",
-            "tituloPagBD": "Base de datos SLDP",
-            "tituloPagEquipos": "Base de datos d'equipos",
-            "tituloPagJugadores": "Base de datos de xugadores",
-            "plantilla": "Plantía",
-            "companeros": "Compañeros de posición",
-            "volver": "Volver atrás",
-            "val": "VAL",
-            "fundacion": "Fundación",
-            "localizacion": "Llocalización",
-            "estadio": "Estadiu",
-            "titulos": "Títulos",
-            "nombre": "Nome",
-            "apellidos": "Apellíos",
-            "posicion": "Pos.",
-            "posSec": "Pos. sec.",
-            "nacionalidad": "Nacionalidá",
-            "nacimiento": "Nacimientu",
-            "sinDatos": "Ensin datos",
-            "cargando": "Cargando...",
-            "sinJugadores": "Esti equipu nun tien xugadores.",
-            "sinCompaneros": "Nun hai compañeros na mesma posición.",
-            "sinEquipos": "Nun hai equipos con esos filtros.",
             "bd": "Bases de datos",
             "jugadores": "Xugadores",
             "equipos": "Equipos",
@@ -307,35 +278,6 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LCAS/Nosotros"
         },
         "textos": {
-            "CCAA": "Regiones",
-            "Ligas": "Ligas",
-            "TituloGalTut": "Versión Modding del Mod",
-            "Filtros": "Filtros",
-            "Divisiones": "Divisiones",
-            "Comunidades": "Comunidades",
-            "Regional": "Regional",
-            "tituloPagBD": "Base de Datos SLDP",
-            "tituloPagEquipos": "Base Datos Equipos",
-            "tituloPagJugadores": "Base Datos Jugadores",
-            "plantilla": "Plantilla",
-            "companeros": "Compañeros de posición",
-            "volver": "Volver Atrás",
-            "val": "VAL",
-            "fundacion": "Fundación",
-            "localizacion": "Localización",
-            "estadio": "Estadio",
-            "titulos": "Títulos",
-            "nombre": "Nombre",
-            "apellidos": "Apellidos",
-            "posicion": "Pos.",
-            "posSec": "Pos. Sec.",
-            "nacionalidad": "Nacionalidad",
-            "nacimiento": "Nacimiento",
-            "sinDatos": "Sin datos",
-            "cargando": "Cargando...",
-            "sinJugadores": "Este equipo no tiene jugadores.",
-            "sinCompaneros": "No hay compañeros en la misma posición.",
-            "sinEquipos": "No hay equipos con esos filtros.",
             "bd": "Bases de datos",
             "jugadores": "Jugadores",
             "equipos": "Equipos",
@@ -409,35 +351,6 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LCAT/Nosotros"
         },
         "textos": {
-            "CCAA": "Regions",
-            "Ligas": "Lligues",
-            "TituloGalTut": "Versió modding del mod",
-            "Filtros": "Filtres",
-            "Divisiones": "Divisions",
-            "Comunidades": "Comunitats",
-            "Regional": "Regional",
-            "tituloPagBD": "Base de dades SLDP",
-            "tituloPagEquipos": "Base de dades d'equips",
-            "tituloPagJugadores": "Base de dades de jugadors",
-            "plantilla": "Plantilla",
-            "companeros": "Companys de posició",
-            "volver": "Tornar enrere",
-            "val": "VAL",
-            "fundacion": "Fundació",
-            "localizacion": "Localització",
-            "estadio": "Estadi",
-            "titulos": "Títols",
-            "nombre": "Nom",
-            "apellidos": "Cognoms",
-            "posicion": "Pos.",
-            "posSec": "Pos. sec.",
-            "nacionalidad": "Nacionalitat",
-            "nacimiento": "Naixement",
-            "sinDatos": "Sense dades",
-            "cargando": "Carregant...",
-            "sinJugadores": "Aquest equip no té jugadors.",
-            "sinCompaneros": "No hi ha companys en la mateixa posició.",
-            "sinEquipos": "No hi ha equips amb aquests filtres.",
             "bd": "Bases de dades",
             "jugadores": "Jugadors",
             "equipos": "Equips",
@@ -511,35 +424,6 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LING/Nosotros"
         },
         "textos": {
-            "CCAA": "Regions",
-            "Ligas": "Leagues",
-            "TituloGalTut": "Modding version of the mod",
-            "Filtros": "Filters",
-            "Divisiones": "Divisions",
-            "Comunidades": "Communities",
-            "Regional": "Regional",
-            "tituloPagBD": "SLDP Database",
-            "tituloPagEquipos": "Teams Database",
-            "tituloPagJugadores": "Players Database",
-            "plantilla": "Squad",
-            "companeros": "Players in the same position",
-            "volver": "Go back",
-            "val": "OVR",
-            "fundacion": "Founded",
-            "localizacion": "Location",
-            "estadio": "Stadium",
-            "titulos": "Titles",
-            "nombre": "Name",
-            "apellidos": "Surname",
-            "posicion": "Pos.",
-            "posSec": "Sec. pos.",
-            "nacionalidad": "Nationality",
-            "nacimiento": "Date of birth",
-            "sinDatos": "No data",
-            "cargando": "Loading...",
-            "sinJugadores": "This team has no players.",
-            "sinCompaneros": "There are no players in the same position.",
-            "sinEquipos": "No teams match these filters.",
             "bd": "Databases",
             "jugadores": "Players",
             "equipos": "Teams",
@@ -613,35 +497,6 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LEUS/Nosotros"
         },
         "textos": {
-            "CCAA": "Eskualdeak",
-            "Ligas": "Ligak",
-            "TituloGalTut": "Moddaren modding bertsioa",
-            "Filtros": "Iragazkiak",
-            "Divisiones": "Mailak",
-            "Comunidades": "Erkidegoak",
-            "Regional": "Eskualdekoa",
-            "tituloPagBD": "SLDP datu-basea",
-            "tituloPagEquipos": "Taldeen datu-basea",
-            "tituloPagJugadores": "Jokalarien datu-basea",
-            "plantilla": "Taldekideak",
-            "companeros": "Posizio bereko jokalariak",
-            "volver": "Atzera itzuli",
-            "val": "BAL",
-            "fundacion": "Sorrera",
-            "localizacion": "Kokapena",
-            "estadio": "Estadioa",
-            "titulos": "Tituluak",
-            "nombre": "Izena",
-            "apellidos": "Abizenak",
-            "posicion": "Pos.",
-            "posSec": "Bigarren pos.",
-            "nacionalidad": "Nazionalitatea",
-            "nacimiento": "Jaiotza-data",
-            "sinDatos": "Daturik ez",
-            "cargando": "Kargatzen...",
-            "sinJugadores": "Talde honek ez du jokalaririk.",
-            "sinCompaneros": "Ez dago posizio bereko jokalaririk.",
-            "sinEquipos": "Ez dago iragazki horiek betetzen dituen talderik.",
             "bd": "Datu-baseak",
             "jugadores": "Jokalariak",
             "equipos": "Taldeak",
@@ -715,35 +570,6 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LGAL/Nosotros"
         },
         "textos": {
-            "CCAA": "Rexións",
-            "Ligas": "Ligas",
-            "TituloGalTut": "Versión modding do mod",
-            "Filtros": "Filtros",
-            "Divisiones": "Divisións",
-            "Comunidades": "Comunidades",
-            "Regional": "Rexional",
-            "tituloPagBD": "Base de datos SLDP",
-            "tituloPagEquipos": "Base de datos de equipos",
-            "tituloPagJugadores": "Base de datos de xogadores",
-            "plantilla": "Cadro",
-            "companeros": "Compañeiros de posición",
-            "volver": "Volver atrás",
-            "val": "VAL",
-            "fundacion": "Fundación",
-            "localizacion": "Localización",
-            "estadio": "Estadio",
-            "titulos": "Títulos",
-            "nombre": "Nome",
-            "apellidos": "Apelidos",
-            "posicion": "Pos.",
-            "posSec": "Pos. sec.",
-            "nacionalidad": "Nacionalidade",
-            "nacimiento": "Nacemento",
-            "sinDatos": "Sen datos",
-            "cargando": "Cargando...",
-            "sinJugadores": "Este equipo non ten xogadores.",
-            "sinCompaneros": "Non hai compañeiros na mesma posición.",
-            "sinEquipos": "Non hai equipos con eses filtros.",
             "bd": "Bases de datos",
             "jugadores": "Xogadores",
             "equipos": "Clubes",
@@ -817,35 +643,6 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LLEO/Nosotros"
         },
         "textos": {
-            "CCAA": "Rexiones",
-            "Ligas": "Ligas",
-            "TituloGalTut": "Versión modding del mod",
-            "Filtros": "Filtros",
-            "Divisiones": "Divisiones",
-            "Comunidades": "Comunidades",
-            "Regional": "Rexional",
-            "tituloPagBD": "Base de datos SLDP",
-            "tituloPagEquipos": "Base de datos d'equipos",
-            "tituloPagJugadores": "Base de datos de xugadores",
-            "plantilla": "Prantiella",
-            "companeros": "Compañeiros de posición",
-            "volver": "Volver atrás",
-            "val": "VAL",
-            "fundacion": "Fundación",
-            "localizacion": "Llocalización",
-            "estadio": "Estadiu",
-            "titulos": "Títulos",
-            "nombre": "Nome",
-            "apellidos": "Apellidos",
-            "posicion": "Pos.",
-            "posSec": "Pos. sec.",
-            "nacionalidad": "Nacionalidá",
-            "nacimiento": "Nacimientu",
-            "sinDatos": "Sin datos",
-            "cargando": "Cargando...",
-            "sinJugadores": "Esti equipu nun tien xugadores.",
-            "sinCompaneros": "Nun hai compañeiros na mesma posición.",
-            "sinEquipos": "Nun hai equipos con esos filtros.",
             "bd": "Bases de datos",
             "jugadores": "Xugadores",
             "equipos": "Equipos",
@@ -919,35 +716,6 @@ const jsonWeb = [
             "Nosotros": "https://raw.githubusercontent.com/diegodiegod69/Web-Interfaces-SLDP/refs/heads/main/Interfaces%20SLDP/botones/botones-idiomas/LVAL/Nosotros"
         },
         "textos": {
-            "CCAA": "Regions",
-            "Ligas": "Lligues",
-            "TituloGalTut": "Versió modding del mod",
-            "Filtros": "Filtres",
-            "Divisiones": "Divisions",
-            "Comunidades": "Comunitats",
-            "Regional": "Regional",
-            "tituloPagBD": "Base de dades SLDP",
-            "tituloPagEquipos": "Base de dades d'equips",
-            "tituloPagJugadores": "Base de dades de jugadors",
-            "plantilla": "Plantilla",
-            "companeros": "Companys de posició",
-            "volver": "Tornar arrere",
-            "val": "VAL",
-            "fundacion": "Fundació",
-            "localizacion": "Localització",
-            "estadio": "Estadi",
-            "titulos": "Títols",
-            "nombre": "Nom",
-            "apellidos": "Cognoms",
-            "posicion": "Pos.",
-            "posSec": "Pos. sec.",
-            "nacionalidad": "Nacionalitat",
-            "nacimiento": "Naiximent",
-            "sinDatos": "Sense dades",
-            "cargando": "Carregant...",
-            "sinJugadores": "Este equip no té jugadors.",
-            "sinCompaneros": "No hi ha companys en la mateixa posició.",
-            "sinEquipos": "No hi ha equips amb eixos filtres.",
             "bd": "Bases de dades",
             "jugadores": "Jugadors",
             "equipos": "Equips",
@@ -1011,265 +779,10 @@ const jsonWeb = [
     }
 ];
 
-//Traducción compartida (también para las páginas que no tienen selector)
-function idiomaGuardado() {
-    let codigo = "LCAS";
-    try { codigo = localStorage.getItem("idiomaSLDP") || "LCAS"; } catch (e) { }
-    return jsonWeb.find((l) => l.codigo === codigo) || jsonWeb.find((l) => l.codigo === "LCAS");
-}
-
-function tr(clave) {
-    return idiomaGuardado().textos[clave] ?? clave;
-}
-
-//Nombres de las comunidades en cada idioma (la clave es el id de los filtros)
-const COMUNIDADES_I18N = {
-    "Galicia": {
-        "LAST": "Galicia",
-        "LCAS": "Galicia",
-        "LCAT": "Galícia",
-        "LING": "Galicia",
-        "LEUS": "Galizia",
-        "LGAL": "Galiza",
-        "LLEO": "Galicia",
-        "LVAL": "Galícia"
-    },
-    "Asturias": {
-        "LAST": "Asturies",
-        "LCAS": "Asturias",
-        "LCAT": "Astúries",
-        "LING": "Asturias",
-        "LEUS": "Asturias",
-        "LGAL": "Asturias",
-        "LLEO": "Asturies",
-        "LVAL": "Astúries"
-    },
-    "Cantabria": {
-        "LAST": "Cantabria",
-        "LCAS": "Cantabria",
-        "LCAT": "Cantàbria",
-        "LING": "Cantabria",
-        "LEUS": "Kantabria",
-        "LGAL": "Cantabria",
-        "LLEO": "Cantabria",
-        "LVAL": "Cantàbria"
-    },
-    "Euskadi": {
-        "LAST": "Euskadi",
-        "LCAS": "Euskadi",
-        "LCAT": "Euskadi",
-        "LING": "Basque Country",
-        "LEUS": "Euskadi",
-        "LGAL": "Euskadi",
-        "LLEO": "Euskadi",
-        "LVAL": "Euskadi"
-    },
-    "Navarra": {
-        "LAST": "Navarra",
-        "LCAS": "Navarra",
-        "LCAT": "Navarra",
-        "LING": "Navarre",
-        "LEUS": "Nafarroa",
-        "LGAL": "Navarra",
-        "LLEO": "Navarra",
-        "LVAL": "Navarra"
-    },
-    "Aragon": {
-        "LAST": "Aragón",
-        "LCAS": "Aragón",
-        "LCAT": "Aragó",
-        "LING": "Aragon",
-        "LEUS": "Aragoi",
-        "LGAL": "Aragón",
-        "LLEO": "Aragón",
-        "LVAL": "Aragó"
-    },
-    "Cataluña": {
-        "LAST": "Cataluña",
-        "LCAS": "Cataluña",
-        "LCAT": "Catalunya",
-        "LING": "Catalonia",
-        "LEUS": "Katalunia",
-        "LGAL": "Cataluña",
-        "LLEO": "Cataluña",
-        "LVAL": "Catalunya"
-    },
-    "Rioja": {
-        "LAST": "La Rioja",
-        "LCAS": "La Rioja",
-        "LCAT": "La Rioja",
-        "LING": "La Rioja",
-        "LEUS": "Errioxa",
-        "LGAL": "A Rioxa",
-        "LLEO": "La Rioxa",
-        "LVAL": "La Rioja"
-    },
-    "CastillaLeon": {
-        "LAST": "Castiella y Llión",
-        "LCAS": "Castilla y León",
-        "LCAT": "Castella i Lleó",
-        "LING": "Castile and León",
-        "LEUS": "Gaztela eta Leon",
-        "LGAL": "Castela e León",
-        "LLEO": "Castiella y Llión",
-        "LVAL": "Castella i Lleó"
-    },
-    "Madrid": {
-        "LAST": "Madrid",
-        "LCAS": "Madrid",
-        "LCAT": "Madrid",
-        "LING": "Madrid",
-        "LEUS": "Madril",
-        "LGAL": "Madrid",
-        "LLEO": "Madrid",
-        "LVAL": "Madrid"
-    },
-    "Baleares": {
-        "LAST": "Islles Baleares",
-        "LCAS": "Illes Balears",
-        "LCAT": "Illes Balears",
-        "LING": "Balearic Islands",
-        "LEUS": "Balear Uharteak",
-        "LGAL": "Illas Baleares",
-        "LLEO": "Islas Baleares",
-        "LVAL": "Illes Balears"
-    },
-    "Valencia": {
-        "LAST": "Comunidá Valenciana",
-        "LCAS": "Comunidad Valenciana",
-        "LCAT": "Comunitat Valenciana",
-        "LING": "Valencian Community",
-        "LEUS": "Valentziako Erkidegoa",
-        "LGAL": "Comunidade Valenciana",
-        "LLEO": "Comunidá Valenciana",
-        "LVAL": "Comunitat Valenciana"
-    },
-    "CastillaMancha": {
-        "LAST": "Castiella-La Mancha",
-        "LCAS": "Castilla La Mancha",
-        "LCAT": "Castella-la Manxa",
-        "LING": "Castilla-La Mancha",
-        "LEUS": "Gaztela-Mantxa",
-        "LGAL": "Castela-A Mancha",
-        "LLEO": "Castiella-La Mancha",
-        "LVAL": "Castella-la Manxa"
-    },
-    "Extremadura": {
-        "LAST": "Estremadura",
-        "LCAS": "Extremadura",
-        "LCAT": "Extremadura",
-        "LING": "Extremadura",
-        "LEUS": "Extremadura",
-        "LGAL": "Estremadura",
-        "LLEO": "Estremadura",
-        "LVAL": "Extremadura"
-    },
-    "Andalucia": {
-        "LAST": "Andalucía",
-        "LCAS": "Andalucía",
-        "LCAT": "Andalusia",
-        "LING": "Andalusia",
-        "LEUS": "Andaluzia",
-        "LGAL": "Andalucía",
-        "LLEO": "Andalucía",
-        "LVAL": "Andalusia"
-    },
-    "Murcia": {
-        "LAST": "Rexón de Murcia",
-        "LCAS": "Región de Murcia",
-        "LCAT": "Regió de Múrcia",
-        "LING": "Region of Murcia",
-        "LEUS": "Murtziako Eskualdea",
-        "LGAL": "Rexión de Murcia",
-        "LLEO": "Rexión de Murcia",
-        "LVAL": "Regió de Múrcia"
-    },
-    "Canarias": {
-        "LAST": "Islles Canaries",
-        "LCAS": "Islas Canarias",
-        "LCAT": "Illes Canàries",
-        "LING": "Canary Islands",
-        "LEUS": "Kanariar Uharteak",
-        "LGAL": "Illas Canarias",
-        "LLEO": "Islas Canarias",
-        "LVAL": "Illes Canàries"
-    },
-    "Ceuta": {
-        "LAST": "Ceuta",
-        "LCAS": "Ceuta",
-        "LCAT": "Ceuta",
-        "LING": "Ceuta",
-        "LEUS": "Ceuta",
-        "LGAL": "Ceuta",
-        "LLEO": "Ceuta",
-        "LVAL": "Ceuta"
-    },
-    "Melilla": {
-        "LAST": "Melilla",
-        "LCAS": "Melilla",
-        "LCAT": "Melilla",
-        "LING": "Melilla",
-        "LEUS": "Melilla",
-        "LGAL": "Melilla",
-        "LLEO": "Melilla",
-        "LVAL": "Melilla"
-    },
-    "CeutaMelilla": {
-        "LAST": "Ceuta y Melilla",
-        "LCAS": "Ceuta y Melilla",
-        "LCAT": "Ceuta i Melilla",
-        "LING": "Ceuta and Melilla",
-        "LEUS": "Ceuta eta Melilla",
-        "LGAL": "Ceuta e Melilla",
-        "LLEO": "Ceuta y Melilla",
-        "LVAL": "Ceuta i Melilla"
-    }
-};
-
-//Las comunidades también se pueden usar con data-i18n="id"
-jsonWeb.forEach((l) => {
-    for (const [id, nombres] of Object.entries(COMUNIDADES_I18N)) l.textos[id] = nombres[l.codigo];
-});
-
-function traducirComunidades(idioma = idiomaGuardado()) {
-    //Menú de filtros
-    document.querySelectorAll(".CCAABD a[id]").forEach((a) => {
-        const nombres = COMUNIDADES_I18N[a.id];
-        if (nombres) a.textContent = nombres[idioma.codigo];
-    });
-
-    //Tarjetas de la página de comunidades
-    if (!location.pathname.includes("BDComunidades")) return;
-    document.querySelectorAll(".GaleriaTarjetas p.nombre").forEach((p) => {
-        //la primera vez se guarda el id a partir del nombre en castellano
-        p.dataset.ccaa ??= Object.keys(COMUNIDADES_I18N).find((id) => COMUNIDADES_I18N[id].LCAS === p.textContent) ?? "";
-        const nombres = COMUNIDADES_I18N[p.dataset.ccaa];
-        if (nombres) p.textContent = nombres[idioma.codigo];
-    });
-}
-
-//Las tarjetas se crean más tarde: se traducen al aparecer
-const galeriaCCAA = document.querySelector(".GaleriaTarjetas");
-if (galeriaCCAA) new MutationObserver(() => traducirComunidades()).observe(galeriaCCAA, { childList: true });
-
-function traducirPagina(idioma = idiomaGuardado()) {
-    document.documentElement.lang = idioma.lang;
-    document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const texto = idioma.textos[el.dataset.i18n];
-        if (texto !== undefined) el.textContent = texto;
-    });
-    traducirComunidades(idioma);
-}
-
-//Si el idioma cambia en la página principal, se actualiza el iframe
-window.addEventListener("storage", (e) => {
-    if (e.key === "idiomaSLDP") traducirPagina();
-});
-
 //Selector Idiomas Web
 function iniciarSelectorIdioma() {
     const selectorIdioma = document.querySelector("div.BanderaIdioma");
-    if (!selectorIdioma) { traducirPagina(); return; }   // sin selector: solo traducir
+    if (!selectorIdioma) return;                   // esta página no tiene el selector
 
     const lista = selectorIdioma.querySelector(".SelecBan");
     const banderaActual = document.querySelector("#BanderaActual img");
@@ -1280,7 +793,12 @@ function iniciarSelectorIdioma() {
 
         banderaActual.src = idioma.bandera;
         banderaActual.alt = idioma.nombre;
-        traducirPagina(idioma);
+        document.documentElement.lang = idioma.lang;
+
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const texto = idioma.textos[el.dataset.i18n];
+            if (texto !== undefined) el.textContent = texto;
+        });
 
         // Botones de la cabecera (imagen normal .webp / imagen hover .png)
         for (const id in idioma.botones) {
@@ -1355,12 +873,15 @@ function iniciarDescarga() {
     const contador = document.getElementById("contador");
     if (!enlace || !check || !contador) return;    // no es la página de descargas
 
+    // Guarda el enlace real antes de quitarlo (vale href o data-href)
+    const destino = enlace.dataset.href || enlace.getAttribute("href");
+
     const fin = Date.now() + 20000;                // 20 segundos
     let terminado = false;
 
     function actualizarEnlace() {
         const activo = terminado || check.checked;
-        if (activo) enlace.href =   "https://transfer.it/t/I1EctRtyFLDS";
+        if (activo) enlace.href = destino;
         else enlace.removeAttribute("href");
         enlace.classList.toggle("deshabilitado", !activo);
         enlace.setAttribute("aria-disabled", String(!activo));
